@@ -1,4 +1,11 @@
 {
+  "Agent Builder": "エージェントビルダー",
+  "AgentKit": "エージェントキット",
+  "Workspace Agents": "ワークスペースエージェンツ",
+  "Agents SDK": "エージェンツエスディーケー",
+  "ChatKit": "チャットキット",
+  "Evals": "イーバルス",
+  "Prompt Objects": "プロンプトオブジェクツ",
   "Mistral Large 4": "ミストラル・ラージ・フォー",
   "Gemini 4 Carbon": "ジェミナイ・フォー・カーボン",
   "MAI-Base-2": "マイ・ベース・ツー",

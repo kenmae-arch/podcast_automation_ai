@@ -887,5 +887,12 @@
     "audio_file": "episode_2026-11-29_2.mp3",
     "size_bytes": 4333861,
     "published": "2026-11-28T15:13:20.426336+00:00"
+  },
+  {
+    "title": "2026年11月30日：OpenAIがノーコードのAIエージェント構築ツール『Agent Builder』を本日終了——APIの『Prompt Objects』やモデル評価ツール『Evals』も同じ11月30日で区切り。移行先はコード重視の『Agents SDK』とChatGPT内で自然言語で作る『Workspace Agents』の二本で、組んだ処理フローの自動変換や同一動作は保証されず、後継ノーコードの予告はなし",
+    "description": "本日11月30日、OpenAIがノーコードのAIエージェント構築ツール『Agent Builder』の提供を終了。今年6月3日に告知され、半年の移行期間を経ての区切り。APIで再利用する『Prompt Objects』やモデル評価ツール『Evals』も同日終了。移行先はコード重視の『Agents SDK』と、ChatGPT内で自然言語で作る『Workspace Agents』の二つ(ChatKitは継続)。組んだ処理フローは自動変換されず同一動作の保証もないとOpenAIは明言。公式告知・海外報道に基づく。",
+    "audio_file": "episode_2026-11-30.mp3",
+    "size_bytes": 3033546,
+    "published": "2026-11-29T15:12:30.407918+00:00"
   }
 ]

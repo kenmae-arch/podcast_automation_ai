@@ -13,7 +13,7 @@
       <link>https://kenmae-arch.github.io/podcast_automation_ai</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:12:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:15:15 +0000</lastBuildDate>
     <itunes:author>AI Insights Daily Podcast</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://kenmae-arch.github.io/podcast_automation_ai/cover.jpg"/>
@@ -22,6 +22,13 @@
       <itunes:name>AI Insights Daily Podcast</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>2026年11月30日：OpenAIがノーコードのAIエージェント構築ツール『Agent Builder』を本日終了——2025年10月6日のDevDayでAgentKitの一部としてベータ登場から1年あまり。再利用プロンプトの『Prompt Objects』も同日終了、評価ツール『Evals』は10月31日に読み取り専用化を経て本日完全停止。移行先はコードの『Agents SDK』とChatGPT内で言葉で作る『Workspace Agents』の二本で、組んだ処理フローの自動変換はなく、決定論を強く前提にしたワークフローは忠実に移せない可能性。ChatKitとResponses APIは継続</title>
+      <description>本日11月30日、OpenAIがノーコードのAIエージェント構築ツール『Agent Builder』の提供を終了。2025年10月6日のDevDayで『AgentKit』の一部としてドラッグ・アンド・ドロップのキャンバスとして登場(当時はベータ版扱いで、一般提供はChatKitと評価機能)、1年あまりでの終了となる。告知は今年6月3日で、半年の移行期間を経ての区切り。APIで再利用する『Prompt Objects』も同日終了。評価ツール『Evals』は段階的で、既存の評価は10月31日に読み取り専用化され、ダッシュボード・API・採点の仕組みが本日完全停止。移行先はコード重視の『Agents SDK』と、ChatGPT内で自然言語で作る『Workspace Agents』の二つ。ChatKitは継続しResponses APIにも影響なし。組んだ処理フローは自動変換されず、報道によればOpenAIの移行ガイドは決定論的な動作を強く前提にしたワークフローはWorkspace Agentsへ忠実に移せない可能性があると注意を促している。画面上のビルダーの後継は予告されておらず、ノーコードの行き先はWorkspace Agentsとして案内される形。日付や条件は主に第三者の報道・ブログに基づき、OpenAIの公表ページ自体は未確認。</description>
+      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-11-30_2.mp3</guid>
+      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-11-30_2.mp3" length="3801799" type="audio/mpeg"/>
+      <pubDate>Mon, 30 Nov 2026 00:15:15 +0000</pubDate>
+    </item>
     <item>
       <title>2026年11月30日：OpenAIがノーコードのAIエージェント構築ツール『Agent Builder』を本日終了——APIの『Prompt Objects』やモデル評価ツール『Evals』も同じ11月30日で区切り。移行先はコード重視の『Agents SDK』とChatGPT内で自然言語で作る『Workspace Agents』の二本で、組んだ処理フローの自動変換や同一動作は保証されず、後継ノーコードの予告はなし</title>
       <description>本日11月30日、OpenAIがノーコードのAIエージェント構築ツール『Agent Builder』の提供を終了。今年6月3日に告知され、半年の移行期間を経ての区切り。APIで再利用する『Prompt Objects』やモデル評価ツール『Evals』も同日終了。移行先はコード重視の『Agents SDK』と、ChatGPT内で自然言語で作る『Workspace Agents』の二つ(ChatKitは継続)。組んだ処理フローは自動変換されず同一動作の保証もないとOpenAIは明言。公式告知・海外報道に基づく。</description>

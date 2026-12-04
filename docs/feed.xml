@@ -13,7 +13,7 @@
       <link>https://kenmae-arch.github.io/podcast_automation_ai</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:15:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:13:02 +0000</lastBuildDate>
     <itunes:author>AI Insights Daily Podcast</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://kenmae-arch.github.io/podcast_automation_ai/cover.jpg"/>
@@ -22,6 +22,13 @@
       <itunes:name>AI Insights Daily Podcast</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>2026年12月5日：チャールズ国王が主導し『ダンフリーズ・ハウス原則』発表——主要AI企業6社が約3か月かけて策定した人間中心の10原則、人命や有罪の判断は人間が責任を持つなどを掲げるが法的拘束力はなし／大手8社がポスト量子暗号への移行を支持する共同声明</title>
+      <description>本日12月5日のAI INSIGHTS デイリーは、AIのルールと安全をめぐる二本立て。(1)チャールズ国王が音頭を取り、12月4日に自主的なAIの10原則『ダンフリーズ・ハウス原則』を発表。グーグル・ディープマインド、エヌビディア、OpenAI、Anthropic、マイクロソフト、アマゾンが約3か月かけて策定し、ディッチリー財団が取りまとめ。安全・正直・透明、人命や有罪の判断は人間が責任を持つ、重要サービスでの不服申し立て権、子ども保護などを掲げるが法的拘束力はなし。(2)アマゾン、Anthropic、アップル、クラウドフレア、グーグル、マイクロソフト、OpenAI、オラクルの8社が、NSAの呼びかけを受けポスト量子暗号への移行を支持する共同声明を発表。</description>
+      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-05.mp3</guid>
+      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-05.mp3" length="3865329" type="audio/mpeg"/>
+      <pubDate>Fri, 04 Dec 2026 15:13:02 +0000</pubDate>
+    </item>
     <item>
       <title>2026年12月4日：グーグルが12月2日に音声AI『Gemini 4 Live』と70言語超のリアルタイム翻訳を発表——最初の音声応答まで約0.39秒で前世代比3倍超、翻訳の待ち時間はほぼ半減、グーグル翻訳やGoogle Meetへ順次（Meetは対象のGoogle AI加入者が先行）、スマートグラスは12月10日発売／アマゾンはAWS re:Inventでオープンウェイトの新モデル『Ergo』を公開（1.1兆パラメータ、毎秒400トークン超・高速モードは最大2200ながらプレビュー段階、米国発の公開モデルで7指標1位は自社計測で中国Kimiには一部で劣る）</title>
       <description>本日12月4日のAI INSIGHTS デイリーは、音声AIとオープンモデルの二本立て。(1)グーグルが12月2日にGemini 4 LiveとGemini 4 Live Translateを発表。最初の音声応答までが約0.39秒で前世代Gemini 3.8 Liveの3倍超に高速化。70以上の言語のリアルタイム翻訳は開始までの待ち時間がほぼ半減(3秒超→2秒未満とする報道も)、グーグル翻訳(Android/iPhone)へ順次展開し手持ちのヘッドホンで聞ける。Google Meetは対象のGoogle AI加入者が先行しWorkspace利用者は後から。スマートグラスは12月10日発売で両モデルが動くが、グラスでの翻訳は当初アメリカと韓国に限られるとする報道がある。(2)アマゾンが12月1日のAWS re:Inventでオープンウェイトの新モデルErgoを公開。1.1兆パラメータで一度に動くのは一部のみ、毎秒400トークン超(高速モードは最大2200だが公開範囲を限ったプレビューで料金も後日案内)、入力100万トークン1ドル・出力3ドル。米国発の公開モデルで自社が示した7つのコーディング指標すべて1位と主張するが自社計測であり、中国のKimi K3.1 Proは同じ指標の一部でErgoを上回る(DeepSWE 77.9対74.2、ターミナルベンチ4.0で63.3対46.2との比較)。アマゾン自身の社内テストでも長い手順の項目はクロードに20.5対60.1と大きく離されている。エージェント統制のGreenlightも発表され、Bedrock経由のクロード・コードを含む連携とともに業界は『働くAI』へ重心を移している。</description>

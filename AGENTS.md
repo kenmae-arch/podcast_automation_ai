@@ -40,7 +40,7 @@ push するところまでが仕事です。**音声化と配信は GitHub Actio
    **push が完了条件**(push で GitHub Actions が起動し、音声化・配信まで自動で進む)。
 8. **`main.py` は絶対に実行しない。** 音声生成・配信は GitHub Actions
    (`.github/workflows/daily_podcast.yml`)が担当する。CI 以外の環境には Fish Audio の API キーも
-   venv も無く、ローカルでの音声生成は不要かつ不可能。Fish Audio モデルは `s2.1-pro-free` 固定(**変更禁止**)。
+   venv も無く、ローカルでの音声生成は不要かつ不可能。Fish Audio モデルは `s3-pro-free`(S3 Proの無料枠。**有料モデルへの変更は禁止**)。
 9. **直近24時間に新規の話題がまったく見つからない場合は、無理に古い話題を再掲せず、
    `pending.json` を作らずに終了**し、その日は配信スキップとして報告する。
 

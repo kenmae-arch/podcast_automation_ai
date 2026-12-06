@@ -11,7 +11,7 @@
 1. **リサーチ**: AI業界の直近24時間のニュース・話題を収集する
 2. **台本執筆**: `scripts/pending.json` に `{"title", "description", "script"}` のJSONで保存
 3. **生成実行**: `python main.py`(venvが必要。requirements.txt参照)
-   - Fish Audio(モデル `s2.1-pro-free` 固定)で音声化 → `docs/audio/` に保存
+   - Fish Audio(モデル `s3-pro-free` 固定)で音声化 → `docs/audio/` に保存
    - `docs/feed.xml` 更新、台本は `scripts/published/` へ自動アーカイブ
 4. **確認**: 生成されたMP3をユーザーに届ける
 
@@ -57,7 +57,7 @@
 - 実行環境: プロジェクト内 `venv`(なければ `python3 -m venv venv` で作成して `pip install -r requirements.txt`)
 - feedparserは直接URLを渡すとSSLエラーになる環境があるため、`topic_fetcher.py` はrequests経由で取得している
 - ローカルにffmpegがないため、複数チャンクの結合はバイト連結フォールバックで動く
-- Fish Audioモデルは `s2.1-pro-free` 固定(完全無料・フェアユース)。変更禁止
+- Fish Audioモデルは `s3-pro-free` 固定(完全無料・フェアユース)。変更禁止
 
 ## 読みの事前チェック(check_readings.py) — 2026-08-22 ユーザーFBで導入
 

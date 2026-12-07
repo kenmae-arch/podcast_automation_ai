@@ -13,7 +13,7 @@
       <link>https://kenmae-arch.github.io/podcast_automation_ai</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:21:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:15:08 +0000</lastBuildDate>
     <itunes:author>AI Insights Daily Podcast</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://kenmae-arch.github.io/podcast_automation_ai/cover.jpg"/>
@@ -22,6 +22,13 @@
       <itunes:name>AI Insights Daily Podcast</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>2026年12月8日：ロイター報道——米NSAがAIによる暗号研究への規制を検討か。暗号分野の研究者に政府のセキュリティクリアランス取得を求める案、重要な発見はNSAへ事前開示を義務づける案などを検討と報じられる。OpenAIは10月・Googleは11月から関連研究を停止との関係者証言。先週のOpenAI・Anthropicによる暗号の弱点発見の共同声明が背景。ただしNSA・各社の公式確認はなし</title>
+      <description>本日12月8日のAI INSIGHTS デイリーは、AIと国家安全保障が交わる一本立て。ロイターが関係者の話として、米国家安全保障局(NSA)がAIを使った暗号研究への制限を検討中と報道。(1)暗号分野の技術者への政府セキュリティクリアランス取得、(2)重要な発見のNSAへの事前開示義務、(3)一般利用者による暗号の弱点発見への歯止め、の三案が伝えられる。OpenAIは10月頃、Googleは11月頃から関連研究を停止との証言も。先週のOpenAI・Anthropicによる既存暗号技術の弱点発見の共同声明が背景にあるが、NSA・各社の公式な確認はなく、法的義務になるか等も不明。専門家は実効性に懐疑的との声。</description>
+      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-08.mp3</guid>
+      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-08.mp3" length="3426847" type="audio/mpeg"/>
+      <pubDate>Mon, 07 Dec 2026 15:15:08 +0000</pubDate>
+    </item>
     <item>
       <title>2026年12月7日：AWSとアンソロピックがクロードを顧客自身のデータセンターで動かせるように——オンプレミス提供は初、AIファクトリーズとベッドロック経由でオーパス・ソネット・ハイク・フェイブル（フェイブルは地域差）、ナイトロで両社からデータを隔離。ただしアクバンク等は検討段階で稼働までは引き渡しから3〜6か月との報道／タシットが声を出さず口を動かすだけで文字化するヘッドホンを発表（9350万ドルは3ラウンドの累計、一般向けは499ドルで2027年秋見込み・精度と遅延は未公表）</title>
       <description>本日12月7日のAI INSIGHTS デイリーは2本立て。(1)AWSとアンソロピックが、クロードを顧客自身のデータセンター内で動かせるようにすると発表(リインベントでの発表で12月2日とする報道あり)。クロードのオンプレミス提供は初。AWSのAIファクトリーズとベッドロックを通じて提供され、顧客はデータセンターの場所と電力を用意し、インフラの設置と運用はAWSが担う。対象モデルはオーパス・ソネット・ハイク・フェイブルだが、フェイブルへのアクセスは地域によって異なる。推論は顧客のデータセンター内で完結し、プロンプトと出力は既定で外に出ない。AWSはナイトロのバージョン7がアマゾンとアンソロピックの双方からデータを隔てるとし、プロンプト・出力・アップロードファイルを含む企業データにどちらの会社もアクセスできないと説明。ただしアクバンク、フォーレックス、ペトロブラスは導入を検討している組織として報じられたもので完了事例ではなく、二次報道ではデータセンター引き渡しから稼働まで3〜6か月とされる。(2)サンフランシスコのタシットが12月1日にステルスを脱し、声を出さず口を動かすだけで言葉を文字にするヘッドホン『ファウンダーエディション』を発表。イヤーカップのセンサーが電波で発話時の物理的な動きを測る。創業者はスタンフォードで神経科学の博士号を取得したタイラー・ベンスターとガイ・ウィルソン。報じられた9350万ドルは単一ラウンドではなく累計で、2024年12月の2000万ドルと今年6月の6850万ドルを含む3ラウンドの合計。出資者はコースラ・ベンチャーズ、ジェネラル・カタリスト、セレスタ・キャピタル、アマゾンのアレクサ・ファンド、アーム、クアルコム・ベンチャーズ。予約は99ドルの返金可能な保証金、一般向け無線モデルは499ドルで出荷見込みは2027年秋、出荷前にFCCの機器認証が必要。精度・遅延・バッテリー持続時間はいずれも未公表。</description>

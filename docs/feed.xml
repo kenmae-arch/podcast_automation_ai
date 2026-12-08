@@ -13,7 +13,7 @@
       <link>https://kenmae-arch.github.io/podcast_automation_ai</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:18:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:18:20 +0000</lastBuildDate>
     <itunes:author>AI Insights Daily Podcast</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://kenmae-arch.github.io/podcast_automation_ai/cover.jpg"/>
@@ -22,6 +22,13 @@
       <itunes:name>AI Insights Daily Podcast</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>2026年12月9日：サム・アルトマンがアンドリーセン・ホロウィッツの対談で『シンギュラリティの前夜』と発言——二千二十九年はもう予測できない、AIの賢さに人間基準の上限をと持論／ポーランド発ヴィクターが一億ドル調達・評価額約二十億ドル、自社エージェントを『AI従業員』と呼ぶ（十二月七日発表）／グーグル・ジェミナイに最上位エックスハイを超える思考レベル?の噂——未公開モデル『クリプトン』向けかと臆測も公式発表なし</title>
+      <description>本日12月9日のAI INSIGHTS デイリーは三本立て。(1)オープンエーアイのサム・アルトマン氏がアンドリーセン・ホロウィッツのポッドキャスト対談で『シンギュラリティの前夜にいる』と発言。二千二十九年の姿はもう自信を持って予測できないと認め、AIの賢さには人間を基準にした上限を社会として設けることになるだろうとの持論も示した。エージェントの群れ・ロボティクス・雇用への影響にも言及。(2)ポーランド発のAIスタートアップ、ヴィクターが一億ドル（約百五十億円）を調達し評価額は約二十億ドルに。自社エージェントを『AI従業員』と呼ぶのが特徴で、ディーエスティー・グローバルが主導（十二月七日発表）。(3)グーグルのジェミナイに最上位エックスハイを超える思考レベルらしき表示が映ったとユーザーが指摘、未公開モデル『クリプトン』向けかと臆測が広がったが公式発表はなく現時点では未確認の噂。</description>
+      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-09.mp3</guid>
+      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-09.mp3" length="3144306" type="audio/mpeg"/>
+      <pubDate>Tue, 08 Dec 2026 15:18:20 +0000</pubDate>
+    </item>
     <item>
       <title>2026年12月8日：ロイターが12月6日報道——米NSAがAIによる暗号研究への広範な制限を検討。暗号の機微な業務に携わる技術者へのセキュリティクリアランス、重要な解読成果をNSAが先に見る仕組み、商用AI利用者が暗号の弱点を見つける能力の制限の3案を各社に提示と伝えられる。Google・OpenAI・AnthropicはNSAの要請で研究を停止済みで、関係者によればAnthropicは10月から、Googleは11月に停止。背景は12月5日のOpenAI・Anthropic共同声明（弱点はポスト量子暗号の標準には影響せず差し迫った脅威でもないと両社は明言）。NSA・各社の公式確認はなし</title>
       <description>本日12月8日のAI INSIGHTS デイリーは1本立て。ロイターが12月6日、二人の関係者の話として、アメリカの国家安全保障局（NSA）がAIを使った暗号研究に広範な制限をかけることを検討していると報じました。伝えられている案は3つ。(1)暗号の機微な業務に携わるAI業界の技術者に政府発行のセキュリティクリアランスを求める、(2)AIによる解読研究の重要な成果はNSAが先に見られるようにする、(3)商用のAI利用者が暗号アルゴリズムの弱点を見つける能力に歯止めをかける。NSAは検討中の案を各社に示したとされ、Google・OpenAI・AnthropicはNSAの要請を受けて関連研究をすでに停止。関係者によればAnthropicは10月から動きを止めたまま、Googleの研究は11月に事実上停止し、OpenAIも最近になって暗号分野の成果を止めたとザ・インフォメーションが先週報じています。ただしNSAからの公式発表も各社の認否もなく、法的義務になるのか、適用範囲や運用機関もロイターは確認できていません。背景は12月5日土曜のOpenAI・Anthropic共同声明で、両社はそれぞれ公開前モデルのテスト中に既存の暗号技術の弱点を発見したと発表。問題は数学そのものにあり以前から存在したとしつつ、アメリカの国立標準技術研究所のポスト量子暗号標準には影響せず一般利用者への差し迫った脅威でもないと明言し、対象アルゴリズムや手法・発見時期は非公表のまま連邦当局と公表範囲を調整、自社のポスト量子移行は2027年前半へ前倒しとしています。独立系サイバーセキュリティ専門家のクリストファー・ソゴイアン氏はロイターに、海外のAI企業が研究を続けるだけだとして実効性に疑問を示しています。</description>

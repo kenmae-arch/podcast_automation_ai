@@ -27,13 +27,6 @@
       <description>本日12月8日のAI INSIGHTS デイリーは1本立て。ロイターが12月6日、二人の関係者の話として、アメリカの国家安全保障局（NSA）がAIを使った暗号研究に広範な制限をかけることを検討していると報じました。伝えられている案は3つ。(1)暗号の機微な業務に携わるAI業界の技術者に政府発行のセキュリティクリアランスを求める、(2)AIによる解読研究の重要な成果はNSAが先に見られるようにする、(3)商用のAI利用者が暗号アルゴリズムの弱点を見つける能力に歯止めをかける。NSAは検討中の案を各社に示したとされ、Google・OpenAI・AnthropicはNSAの要請を受けて関連研究をすでに停止。関係者によればAnthropicは10月から動きを止めたまま、Googleの研究は11月に事実上停止し、OpenAIも最近になって暗号分野の成果を止めたとザ・インフォメーションが先週報じています。ただしNSAからの公式発表も各社の認否もなく、法的義務になるのか、適用範囲や運用機関もロイターは確認できていません。背景は12月5日土曜のOpenAI・Anthropic共同声明で、両社はそれぞれ公開前モデルのテスト中に既存の暗号技術の弱点を発見したと発表。問題は数学そのものにあり以前から存在したとしつつ、アメリカの国立標準技術研究所のポスト量子暗号標準には影響せず一般利用者への差し迫った脅威でもないと明言し、対象アルゴリズムや手法・発見時期は非公表のまま連邦当局と公表範囲を調整、自社のポスト量子移行は2027年前半へ前倒しとしています。独立系サイバーセキュリティ専門家のクリストファー・ソゴイアン氏はロイターに、海外のAI企業が研究を続けるだけだとして実効性に疑問を示しています。</description>
       <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-08_2.mp3</guid>
       <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-08_2.mp3" length="4634792" type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 00:18:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年12月8日：ロイター報道——米NSAがAIによる暗号研究への規制を検討か。暗号分野の研究者に政府のセキュリティクリアランス取得を求める案、重要な発見はNSAへ事前開示を義務づける案などを検討と報じられる。OpenAIは10月・Googleは11月から関連研究を停止との関係者証言。先週のOpenAI・Anthropicによる暗号の弱点発見の共同声明が背景。ただしNSA・各社の公式確認はなし</title>
-      <description>本日12月8日のAI INSIGHTS デイリーは、AIと国家安全保障が交わる一本立て。ロイターが関係者の話として、米国家安全保障局(NSA)がAIを使った暗号研究への制限を検討中と報道。(1)暗号分野の技術者への政府セキュリティクリアランス取得、(2)重要な発見のNSAへの事前開示義務、(3)一般利用者による暗号の弱点発見への歯止め、の三案が伝えられる。OpenAIは10月頃、Googleは11月頃から関連研究を停止との証言も。先週のOpenAI・Anthropicによる既存暗号技術の弱点発見の共同声明が背景にあるが、NSA・各社の公式な確認はなく、法的義務になるか等も不明。専門家は実効性に懐疑的との声。</description>
-      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-08.mp3</guid>
-      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-08.mp3" length="3426847" type="audio/mpeg"/>
       <pubDate>Mon, 07 Dec 2026 15:15:08 +0000</pubDate>
     </item>
     <item>

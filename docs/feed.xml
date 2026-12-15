@@ -13,7 +13,7 @@
       <link>https://kenmae-arch.github.io/podcast_automation_ai</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:17:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:16:39 +0000</lastBuildDate>
     <itunes:author>AI Insights Daily Podcast</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://kenmae-arch.github.io/podcast_automation_ai/cover.jpg"/>
@@ -22,6 +22,13 @@
       <itunes:name>AI Insights Daily Podcast</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>2026年12月15日：金融庁が対話型の『AI統括検査官』を全面導入へ、不正発見の人手頼みを見直し——まず銀行の検査・監督から。あらかじめ読み込ませた情報をもとに『金融機関の検査での成功、失敗事例は』といった問いに答える想定（日本経済新聞報道。導入時期や他分野への拡大は裏が取れず）／Huskeysが『Alignment CAPTCHA』を発表——人間かボットかではなく、AIエージェントの“行動”を企業ポリシーで制御する逆転のCAPTCHA（同社発表にもとづく）／おまけ:Gemini 4 Argonが本日12月15日からGemini 4 Carbonへ自動振替。表示価格は同額（入力4ドル/出力20ドル、割引は11月末終了）だがCarbonは思考トークンを多く使うため実費は増えうる</title>
+      <description>本日12月15日のAI INSIGHTS デイリー。(1)日本経済新聞の報道によると、金融庁は対話型AI「AI統括検査官」を全面導入する方向で、不正の発見を人手に頼ってきた体制を見直します。まず使うのは銀行の検査・監督。あらかじめ読み込ませた情報をもとにAIが答える仕組みで、「金融機関の検査での成功、失敗事例は」といった質問を検査官が投げる使い方が想定され、過去の検査の蓄積を参照しながら新しい案件に当たれるようにします。英語圏の報道では、人の検査官が見落としかねない不備を金融機関や市場から見つける狙いとも伝えられています。導入の具体的時期や保険・証券への拡大については裏が取れなかったため触れていません。(2)Huskeysが「Alignment CAPTCHA」を発表。人間かボットかを見分ける従来のCAPTCHAとは逆に、サイトを訪れるAIエージェントを対象とし、締め出すのではなく企業の定めたルールに沿って行動を制御します。サイトやアプリを解析してエージェントが動ける範囲やルール上の抜け穴を洗い出し、禁止された操作はブロック、条件付きの操作には認証などの条件を課し、担当者は常時監視も可能。初期のCAPTCHA特許の共同発明者がアドバイザーとして関与し「認証を通ったエージェントでもサイトのルールの中で正しく動くかは別問題」と指摘しています（いずれも同社発表にもとづく内容です）。(3)開発者向けメモ：Gemini 4 Argonは本日12月15日からGemini 4 Carbonへ振り替えられ、Argonの名前で呼び出してもCarbonが応答しCarbonの料金で請求されます。APIの仕様と上限は共通で組み込みは動き続けるとされます。ただし1トークンあたりの表示価格はこの日を境に上がるわけではなく、ArgonもCarbonも標準区分では入力100万トークン4ドル・出力20ドルで同額（導入時の2ドル/10ドルは11月末で終了）。請求が増えうるのは、複雑な作業でCarbonのほうが思考トークンを多く消費するとGoogleが注意しているためで、思考トークンは出力として課金されます。移行先はCarbonか、より速いGemini 4 Neonが案内されています。</description>
+      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-15_2.mp3</guid>
+      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-15_2.mp3" length="4134077" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Dec 2026 00:16:39 +0000</pubDate>
+    </item>
     <item>
       <title>2026年12月15日：金融庁が検査・監督に生成AIを本格導入、対話型『AI統括検査官』を年内にも——まず銀行から、庁内の既存データを使うので銀行の追加提出は不要・将来は保険/証券へ拡大検討(日本経済新聞12月14日報道)／Huskeysが『Alignment CAPTCHA』を発表(12月14日)——人間かボットかではなく、AIエージェントの“行動”を企業ポリシーで制御する逆転のCAPTCHA／おまけ:GoogleがGemini 4 Argonを本日12月15日で提供終了、呼び出しはGemini 4 Carbonへ自動振替で料金に注意</title>
       <description>本日12月15日のAI INSIGHTS デイリーは、AIが“ルール”の側に入り込む話題を中心に。(1)日本経済新聞が12月14日に報道。金融庁が金融機関の検査・監督に生成AIを本格導入し、検査官を支援する対話型AI『AI統括検査官』を早ければ年内にもまず銀行向けに使い始める。庁内の既存データを使うため銀行の追加提出は不要で、将来は保険・証券分野への拡大も検討。(2)Huskeysが12月14日、AIエージェント向けの『Alignment CAPTCHA』を発表。人間かボットかを見分ける従来型と逆に、企業ポリシーに沿ってエージェントの行動を制御する。(3)開発者向けメモ:GoogleがGemini 4 Argonを本日12月15日で提供終了。Argon宛てのAPI呼び出しはGemini 4 Carbonへ自動で振り替えられ、Carbonの料金で課金されるため注意。</description>

@@ -1027,5 +1027,12 @@
     "audio_file": "episode_2026-12-19_2.mp3",
     "size_bytes": 5796301,
     "published": "2026-12-18T15:16:51.148764+00:00"
+  },
+  {
+    "title": "2026年12月20日：グーグルが高速・低コストの新モデル『Gemini Helium』公開（12月18日発表、前世代Hydrogenと同等の知能で出力トークン4割減・毎秒251トークン・入力1.5ドル／出力7.5ドル、数値は自社発表）／OpenAIが映像で会話できる『GPT-Live-1.2』発表、Thinking Machines・メタもリアルタイム対話モデルを相次ぎ公開／Mistralがエヌビディアと組んだオープンモデル『Mistral 5』をプレビュー公開、ディープシークに対抗",
+    "description": "本日12月20日のAI INSIGHTS デイリーは『効率・リアルタイム・オープン』の三本立て。(1)グーグルが12月18日、高速・低コストを狙った新モデルGemini Heliumを公開。前世代Hydrogen並みの知能で出力トークンを4割以上削減、毎秒約251トークン、価格は100万トークンあたり入力1.5ドル・出力7.5ドル（数値は自社発表）。(2)OpenAIが同18日、カメラ映像や画面共有を見せながら会話できるGPT-Live-1.2を発表。17日にはThinking MachinesのInkling Interaction、メタのMuse Realtime Voiceも登場し、リアルタイム対話モデルが各社そろい踏み。(3)Mistralがエヌビディアと共同開発したオープンウェイトモデルMistral 5 Flash／Nanoをプレビュー公開、ディープシークに対抗。",
+    "audio_file": "episode_2026-12-20.mp3",
+    "size_bytes": 3878704,
+    "published": "2026-12-19T15:21:11.834030+00:00"
   }
 ]

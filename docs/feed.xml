@@ -13,7 +13,7 @@
       <link>https://kenmae-arch.github.io/podcast_automation_ai</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:19:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:21:11 +0000</lastBuildDate>
     <itunes:author>AI Insights Daily Podcast</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://kenmae-arch.github.io/podcast_automation_ai/cover.jpg"/>
@@ -22,6 +22,13 @@
       <itunes:name>AI Insights Daily Podcast</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>2026年12月20日：グーグルが高速・低コストの新モデル『Gemini Helium』公開（12月18日発表、前世代Hydrogenと同等の知能で出力トークン4割減・毎秒251トークン・入力1.5ドル／出力7.5ドル、数値は自社発表）／OpenAIが映像で会話できる『GPT-Live-1.2』発表、Thinking Machines・メタもリアルタイム対話モデルを相次ぎ公開／Mistralがエヌビディアと組んだオープンモデル『Mistral 5』をプレビュー公開、ディープシークに対抗</title>
+      <description>本日12月20日のAI INSIGHTS デイリーは『効率・リアルタイム・オープン』の三本立て。(1)グーグルが12月18日、高速・低コストを狙った新モデルGemini Heliumを公開。前世代Hydrogen並みの知能で出力トークンを4割以上削減、毎秒約251トークン、価格は100万トークンあたり入力1.5ドル・出力7.5ドル（数値は自社発表）。(2)OpenAIが同18日、カメラ映像や画面共有を見せながら会話できるGPT-Live-1.2を発表。17日にはThinking MachinesのInkling Interaction、メタのMuse Realtime Voiceも登場し、リアルタイム対話モデルが各社そろい踏み。(3)Mistralがエヌビディアと共同開発したオープンウェイトモデルMistral 5 Flash／Nanoをプレビュー公開、ディープシークに対抗。</description>
+      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-20.mp3</guid>
+      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-20.mp3" length="3878704" type="audio/mpeg"/>
+      <pubDate>Sat, 19 Dec 2026 15:21:11 +0000</pubDate>
+    </item>
     <item>
       <title>2026年12月19日：アンソロピックがAI生成の生物学仮説カタログ『クロード・コンジェクチャーズ』を公開（12月17日）——数千のエージェントを約2か月走らせ数万の候補から270件を無料公開、検証する大学・非営利の研究者に総額最大1億ドル（1件12万ドル＋クレジット10万ドル）。自社ラボで4件に初期の裏付けだが、実験的証明が乏しいまま能力を誇張との批判も／OpenAI・アンソロピックの元安全担当が12月16日に宣誓供述書、米4州の司法長官の訴訟で——司法長官側は独立検証まで開発停止と外部監督の義務化を要求（申し立て段階、両社は異議）／クロードのデスクトップ版に『クイック・ライト』（ベータ）、ほぼ全アプリに声で入力・無料プランから利用可、対応言語は23から60へ</title>
       <description>本日12月19日のAI INSIGHTS デイリーは3本。(1)アンソロピックが12月17日、AIが生み出した生物学の仮説カタログ「Claude Conjectures」を公開。分子生物学チームが数千のClaudeエージェントを約2か月走らせ、公開された遺伝子・タンパク質構造データから数万の候補を得て、公開時点で270件を無料公開しました。ウイルス遺伝子が8文字単位で読まれる可能性、見落とされてきた脳で働く遺伝子、サメの嗅覚受容体の一群などが並び、約60件は自然界の遺伝子編集酵素に関するもの。検証する研究者には総額最大1億ドル（1件あたり現金12万ドル＋Claudeクレジット10万ドル）を助成し、対象は大学・非営利に限られ営利企業は除外、申請にはEnterpriseかTeamプランが必要です。締め切りはなく審査は1月第1週から。自社ラボでは4件に初期の裏付けが取れたとしますが、科学者からは実験的証明が乏しいまま能力を誇張しているとの批判もあり、4件のうち3件は古いモデル由来と報じる媒体もあります（1社のみ）。(2)米4州の司法長官による訴訟で、OpenAIとアンソロピックの元安全担当研究者が12月16日に宣誓供述書を提出。署名者数は2人とも4人とも報じられています。アンソロピックについては元研究者ムリナンク・シャルマが、2025年5月のClaude Opus 4公開の約8日前にセキュリティ方針を緩め、脅威リストから高度な内部犯行者と国家に取り込まれた内部犯行者を外したと主張。OpenAIについては10月に解雇された元安全プログラムマネージャーのジャスミン・ワンが、ローンチチームが自らの安全ケースを承認していたと証言し、同じく10月解雇のトメック・コルバクは判断を事後に正当化するよう求められたと述べたとされます。司法長官側は独立した専門家による安全性の検証までフロンティア開発を停止すること、外部監督の義務化を求めています。いずれも申し立て段階で、両社は訴訟に異議を唱えています。(3)クロードのデスクトップアプリに「quick write」がベータで追加。ほぼどのアプリの入力欄にも音声で入力でき、Macは右Command、Windows/Linuxは右Ctrlを押しながら話します。右Option/Shiftを足すとClaudeに書かせる・直させることも可能。ディクテーション対応言語は23から60へ、音声モードは15から50へ。Free・Pro・Max・Ultraが対象でTeamとEnterpriseは対象外。ターミナル、パスワード管理ソフト、パスワード欄には入力できません。素の書き起こしは保存されませんが、整えたものや依頼内容は保存されます。設定のデスクトップアプリから「Dictate anywhere」で有効化します。</description>

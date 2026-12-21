@@ -13,7 +13,7 @@
       <link>https://kenmae-arch.github.io/podcast_automation_ai</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:17:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:17:52 +0000</lastBuildDate>
     <itunes:author>AI Insights Daily Podcast</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://kenmae-arch.github.io/podcast_automation_ai/cover.jpg"/>
@@ -22,6 +22,13 @@
       <itunes:name>AI Insights Daily Podcast</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>2026年12月21日：Anthropicが次のClaude Opusで『LLMの事前学習研究』への手助けを標準ブロックへ——ブロック時は一つ前のClaudeへ自動切替、自社の次の大型事前学習も6週間以上延期し新モデルの能力研究には14日間の待機期間を試行（重み保護とアラインメントが理由）、社内の研究用モデルは対象外で『はしご外し』との批判も／Metaがオープンウェイトの小型モデル『Muse Glimmer 1.5』を18日公開——約300億パラメータ・文脈100万トークンで24GBのGPU1枚か32GBのMacでローカル動作、ライセンスはApache 2.0、Artificial Analysisは31点</title>
+      <description>本日12月21日のAI INSIGHTS デイリーは、AIをつくる会社が自ら手綱を引き締める動きと、技術を開いていく動きの2本立てです。(1)Anthropicが「Expanding our safeguards on AI research」を公表し、次に出すClaudeの最上位モデルOpusから、LLMの事前学習に関する研究の手助けを標準でブロックすると発表しました。対象は学習データの作り方、トークナイザー、モデルのアーキテクチャ、オプティマイザー、スケーリングで、モデルの大小を問わず適用されます。AI研究のすべてを止めるわけではなく、既存モデルのファインチューニングは今回の狙いではないとしています。ブロックされた依頼はアプリ上で一つ前のClaudeモデルに自動的に切り替わり、切り替わったことも隠さず表示されます。あわせて同社は、自社の次の大型事前学習を少なくとも6週間延期し、新しいフロンティアモデルを能力研究に使う前に14日間の待機期間を置く試験も進めていると説明。理由はモデル重みのセキュリティとアラインメントで、学習に必要な計算量を大きく削減するアルゴリズム（計算の増幅器）の拡散を遅らせる狙いだとしています。一方、社内の研究用モデルが対象外である点には批判が集まり、Hugging Faceの関係者やイーロン・マスク氏らから反競争的だとの声が、また正当な研究まで止まる、力の集中につながるとの指摘も出ていると報じられています。(2)Metaが12月18日、オープンウェイトの小型モデル「Muse Glimmer 1.5」を公開しました。約300億パラメータ、文脈は100万トークンで、24GBのグラフィックボード1枚か32GBのMacでローカル動作するとしています。量子化した重みと1Mトークンのキャッシュで約22GiBに収まり、重みはHugging Faceなどで配布、整数4ビットなどの軽量版もあります。Meta自身の推論エンジンもオープンソースで、OpenAI互換APIのローカルHTTPサーバーを立てられます。ライセンスは従来の独自ライセンスではなくApache 2.0。Artificial AnalysisのIntelligence Indexは31で、小型オープンモデルとしては最高水準と報じられますが、何億パラメータ未満での比較かは媒体により食い違います。ベンチマークの多くはMeta発表で第三者検証はこれから、モデルカードもファインチューニング等の改変で安全対策が弱まりうると警告しています。</description>
+      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-21_2.mp3</guid>
+      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-21_2.mp3" length="4144526" type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 00:17:52 +0000</pubDate>
+    </item>
     <item>
       <title>2026年12月21日：Anthropicが次のClaude Opusで『LLMの事前学習研究』への手助けを標準ブロックへ——ブロック時は一つ前のOpus 5.5に自動切替、次の大型事前学習も11月→1月へ6週間以上延期（重み保護と安全確認が理由、事故は否定）、スタートアップ・投資家は競争阻害＝『はしご外し』と反発／Metaがオープンウェイトの小型モデル『Muse Glimmer 1.5』公開——約300億パラメータでGPU1枚・Macでもローカル動作、ライセンスはApache 2.0、Artificial Analysisで500億未満のオープンモデル最高スコアと主張</title>
       <description>本日12月21日のAI INSIGHTS デイリーは『閉じる動きと開く動き』を対比で2本。(1)Anthropicが次のClaude Opusで、LLMを一から学習させる研究（学習データ・トークナイザー・モデル構造・オプティマイザー・スケーリング）への手助けを標準でブロックすると表明。モデルの大小を問わず適用し、強化学習や高速化は対象外。ブロック時はOpus 5.5に自動で切り替わり、アプリ上でも表示。次の大型事前学習も11月から1月へ少なくとも6週間延期（重み保護と安全性確認が理由、事故はなしと説明）。スタートアップや投資家からは競争阻害＝はしご外しとの反発も。(2)Metaがオープンウェイトの小型モデルMuse Glimmer 1.5を公開。約300億パラメータで24GB級GPU1枚やMacでもローカル動作、ライセンスはApache 2.0。Artificial Analysisで500億パラメータ未満のオープンモデル最高スコアと主張（数値は自社中心、第三者検証はこれから）。</description>

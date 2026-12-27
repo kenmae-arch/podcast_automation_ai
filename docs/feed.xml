@@ -13,7 +13,7 @@
       <link>https://kenmae-arch.github.io/podcast_automation_ai</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:21:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:18:57 +0000</lastBuildDate>
     <itunes:author>AI Insights Daily Podcast</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://kenmae-arch.github.io/podcast_automation_ai/cover.jpg"/>
@@ -22,6 +22,13 @@
       <itunes:name>AI Insights Daily Podcast</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>2026年12月27日：年末のAIはサイバーセキュリティが主役——グーグルのGemini Titanium、OpenAIのGPT-6.2 Cyber（安全性資料が公開され報道は12月22〜23日）、AnthropicのClaude Mythos 5.2と、攻守どちらにも使える専用モデルが相次ぎ提供先を限定して登場。ExploitBench PlusでGPT-6.2 Cyberは52件中43件・82.7%、Gemini Titaniumは63.5%、Mythos 5.2はGPT-6.2 Cyberが上とだけ報じられ具体値は未確認、別テストでは93.3%（前世代21.7%）。いずれもOpenAI側の公表値で第三者検証はこれから／偽のAIコーディング用スキルでパスワードを盗む『TrojanPony』はセキュリティ企業AIRが11月26日時点で487リポジトリを確認（内訳は偽スキル413・ゲーム偽移植51・乗っ取り20・偽アプリ3）、7月から継続。署名済みNotepad++更新プログラムを偽装して悪性DLLを読み込ませDefenderに除外設定を追加しMopsStealerを導入、11月29日時点でも検査3種に合格表示のまま残存</title>
+      <description>本日12月27日日曜日のAI INSIGHTS デイリーは、この12月に各社から相次いだサイバーセキュリティ専用モデルと、AIコーディングツールを狙ったマルウェアの2本立てです。(1)GoogleのGemini Titanium、OpenAIのGPT-6.2 Cyber、AnthropicのClaude Mythos 5.2。いずれも脆弱性の発見と修正に強い一方、同じ能力が攻撃にも使えるデュアルユース技術であるため、提供先を承認制で絞っていると報じられています。GPT-6.2 CyberについてはOpenAIが安全性に関する解説資料を公開しており、報道は12月22日から23日にかけて出ました。性能は、攻撃コードを実際に実行できるかを測るExploitBench Plusで、GPT-6.2 Cyberが52件中43件、82.7%に成功。同テストのGemini Titaniumは63.5%です。Claude Mythos 5.2についてはGPT-6.2 Cyberが上回ったとだけ伝えられており、具体的な数値は確認できていません。別のテストでは93.3%という数字も報告され、前世代の21.7%から大きく伸びています。ただしいずれもOpenAI側が公表した数字で、第三者による検証はこれからです。(2)セキュリティ企業AIRが報告した「TrojanPony」は、Claude Codeなど向けの便利なスキルを装ってGitHubにマルウェアをばらまくキャンペーンで、11月26日時点で487リポジトリに影響が確認されています。内訳は偽スキルのコピー413、ゲームの偽PC移植51、本物の開発者から乗っ取った20、偽AIデスクトップアプリ3。7月から継続していたと報じられています。手口は、正規に署名されたNotepad++の更新プログラムを改名したものが同フォルダの悪性libcurl.dllを読み込み、Microsoft Defenderに除外設定を追加したうえでパスワード窃取型のMopsStealerを導入するというもの。MopsStealerはWindowsの正規プロセス名を騙り、スケジュールされたタスクで再起動後も残存します。11月29日の時点でも偽物が公開ディレクトリに残り、検査サービス3種で合格表示がついたままでした。スキャンの通過は安全の証明にならない、という教訓です。確認方法としては、ホームフォルダのClaude設定フォルダのskillsまたはplugins配下にgup.xmlとlibcurl.dllと並ぶ実行ファイルがないか、システム本来のフォルダ以外の場所にRuntimeBroker.exeがないかが挙げられています。該当した場合はWindowsの再インストールとGitHubトークンを含む資格情報の入れ替えが推奨されます。模倣元の本来のプロジェクト自体は影響を受けていません。</description>
+      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-27_2.mp3</guid>
+      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-27_2.mp3" length="4423305" type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 00:18:57 +0000</pubDate>
+    </item>
     <item>
       <title>2026年12月27日：年末のAIはサイバーセキュリティが主役——グーグルGemini Titanium・オープンエーアイGPT-6.2 Cyber・アンソロピックClaude Mythos 5.2と各社が『攻めにも守りにも使える』専用モデルを相次ぎ投入し提供先を厳しく限定(攻撃コード実行はGPT-6.2 Cyberが自社計測で約83%・第三者検証はこれから)／偽『Claude Code スキル』でパスワードを盗むマルウェア『TrojanPony』が先月末報告・487リポジトリに波及、年末は出どころ確認を</title>
       <description>本日12月27日日曜日のAI INSIGHTS デイリーは、年末らしく新モデル発表が落ち着いた合間に、この12月のテーマ『AIとサイバーセキュリティ』を特集します。(1)グーグルがGemini Titanium、オープンエーアイがGPT-6.2 Cyber、アンソロピックがClaude Mythos 5.2と、脆弱性を見つけて塞ぐ専用モデルを相次いで発表。攻撃にも転用できるため提供先を厳しく絞っています。ベンチマークはいずれも各社の自社計測で、第三者検証はこれから。(2)先月末に報告された偽Claude Codeスキル経由のマルウェア『TrojanPony』。確認されただけで487リポジトリに波及し、ウィンドウズのパスワードを盗みます。年末年始のなりすまし対策として、ツールの出どころ確認を呼びかけます。</description>

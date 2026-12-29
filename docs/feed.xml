@@ -27,13 +27,6 @@
       <description>本日12月29日火曜日のAI INSIGHTS デイリーは年末特集です。ITmedia AI＋が12月28日に公開した振り返り記事によると、OpenAI・Anthropic・Googleの主要3社が2026年に発表した主要AIモデルは、12月23日時点で計40回。内訳はOpenAIが15回、Anthropicが14回、Googleが11回です。首位争いも目まぐるしく、2月にAnthropicのClaude Opus 4.6が首位に立つと2週間後にGoogleのGemini 3.1 Proが取り返し、4月にはGPT-5.5が首位、その後再びAnthropicが返り咲いたと伝えられています。この1年を象徴したのがAnthropicのMythosです。同社は4月の時点で最も能力の高いモデルを一般公開せず、重要なソフトウェアを守る組織に限定して提供していました。6月9日には限定公開の「Claude Mythos 5」と、安全機能を加えて一般公開する「Claude Fable 5」を発表します。ところがFable 5は公開からわずか3日後、米国政府の指令により全利用者への提供が停止されました。再開は7月1日とされています（提供停止の日付は資料によって差異があります）。強すぎる能力をどう世に出すかという問いが、企業の判断だけでなく国家の判断まで巻き込んだ1年でした。後半は2027年の見通しです。ここから先はいずれも予測であり、確定した事実ではない点にご注意ください。スタンフォード大学の研究者らの予想として、AIへの抗議の声がこれまで以上に大きくなること、AIが本格的にロボットへ入り込むことが挙げられています。技術的なキーワードは「エージェント」で、エージェント同士を識別する身分証明のような仕組みや、使いながら学び続ける能力が重要になると複数の専門家が指摘しています。資金面では、ゴールドマン・サックスの試算として、世界のAI投資額が2026年のおよそ1.1兆ドルから2027年にはおよそ1.8兆ドルへ拡大する見通しが報じられていますが、こちらは一次資料までは確認できていません。一方で電力・水・半導体といった物理的な限界が来年はより鮮明になるという指摘もあります。</description>
       <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-29_2.mp3</guid>
       <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-29_2.mp3" length="4186740" type="audio/mpeg"/>
-      <pubDate>Tue, 29 Dec 2026 00:21:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年12月29日：年末特集・2026年はAIモデル『約40本』の激動の年——アイティメディアの振り返りでMythos発表・Fable提供停止・Geminiの巻き返しが話題／2027年の見通しは『エージェント』『ロボット』『AI投資1.8兆ドル』、一方で電力・水・半導体の限界やAIへの抗議拡大も専門家が予想</title>
-      <description>本日12月29日火曜日は年末特集の2本立てです。(1)アイティメディアが12月28日に公開した2026年の振り返り。OpenAI・Anthropic・Googleの主要3社は今年あわせて約40本(15・14・11本)のモデルを発表。強力すぎて一般公開を見送ったAnthropicのMythos、安全版Fableの一時提供停止、出遅れたGoogle Geminiの巻き返しなど評価の割れる話題が続きました。(2)年末恒例の2027年予測。スタンフォード大学の研究者らはAIへの抗議拡大とロボットへの本格展開を予想し、エージェントの自律化と身分証明が鍵に。ゴールドマン・サックスは世界のAI投資が2026年の約1.1兆ドルから2027年に約1.8兆ドルへ拡大と試算する一方、電力・水・半導体の制約が顕在化するとの指摘もあります。</description>
-      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-29.mp3</guid>
-      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-29.mp3" length="3217167" type="audio/mpeg"/>
       <pubDate>Mon, 28 Dec 2026 15:22:03 +0000</pubDate>
     </item>
     <item>

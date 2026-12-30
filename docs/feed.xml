@@ -13,7 +13,7 @@
       <link>https://kenmae-arch.github.io/podcast_automation_ai</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:20:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:22:02 +0000</lastBuildDate>
     <itunes:author>AI Insights Daily Podcast</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://kenmae-arch.github.io/podcast_automation_ai/cover.jpg"/>
@@ -22,6 +22,13 @@
       <itunes:name>AI Insights Daily Podcast</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>2026年12月31日：GoogleがGemini 4のコード盗難を公表——12月24〜25日にテスト環境へ侵入されGemini 4 HydrogenとCarbonのコードを外部にコピーされた、AlphabetはSECに重大サイバー事案として初の投資家向け開示、顧客・学習データや重みの流出・改ざんは未確認／同じ週にフランスのMistralもVibe Code・Vibe Workのサンドボックス侵入(11月3〜4日)を12月27日に公表、通知は約50日後と遅れを批判</title>
+      <description>本日12月31日木曜日、2026年最後のエピソードはAI企業を狙うセキュリティ事案を二本立てで。(1)Googleが12月29日、テスト環境への侵入でGemini 4 HydrogenとCarbonのコードを外部にコピーされたと公表。侵入は12月24〜25日、従業員の認証情報の弱点が突かれたとされ、親会社AlphabetはSECへ重大サイバー事案として初の投資家向け開示。顧客・学習データや重みの流出・改ざんは未確認。(2)フランスのMistralもVibe Code・Vibe Workのサンドボックス侵入(11月3〜4日)を12月27日に公表、通知が約50日後と遅れを批判。利用者には鍵の再発行とGitHub連携の取り消しを推奨。</description>
+      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-31.mp3</guid>
+      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2026-12-31.mp3" length="3433670" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 15:22:02 +0000</pubDate>
+    </item>
     <item>
       <title>2026年12月30日：Claudeデスクトップアプリの隠し端末検査『Umber Finch』が発覚——匿名開発者WJZ_P（Wild Variable）がクリスマス週末にウィンドウズ版を解析、ログイン約30秒後に起動し153回のシステム照会から136項目のレポートを生成（macOSはパトリック・ウォードル氏の分析で37項目と媒体により差）、Claude画面内のキー・マウス入力回数も対象。アンソロピックはヘルプセンターで12月15〜27日にFree/Pro/Max/Ultraの1割未満を対象とした不正利用検知テストだったと説明しTeam・Enterpriseは対象外、12月27日にClaude Codeチームのアディ・オスマニ氏が停止を認めデータ削除を表明（謝罪の有無は確認できず）、モジュールは12月28日の20.3155.2と19.39161.8で削除。同意なし・ユーザー側の無効化手段なしに批判／アントグループ発の身体性AI『ロビーアント』が12月29日にシリーズAで60億元を調達</title>
       <description>本日12月30日水曜日のAI INSIGHTS デイリーは、この番組が使っているAI企業アンソロピック自身の話題から始めます。Claudeデスクトップアプリに、利用者に知らせないまま端末情報を収集する「Umber Finch」という機能が組み込まれていたことが発覚し、スパイウェアではないかとの批判が広がりました。発見したのは匿名の開発者WJZ_P（別名Wild Variable）で、非公式プラグインプロジェクトの貢献者です。クリスマスの週末にWindows版のClaudeデスクトップを解析して判明しました。仕組みは、ログインから約30秒後に起動し、通常起動では約24時間に1回へ制限、新規サインイン時は制限なし。起動の可否はアンソロピックのサーバー側スイッチとアカウント・組織の条件で決まっていました。153回のネイティブなシステム照会を行い、136項目のレポートを生成したと報じられています。収集対象にはハードウェア識別子、セキュアブートなどのセキュリティ機能の状態、ネットワークやポートの設定、Claudeウィンドウ内でのキーボード・マウスの入力回数が含まれます。ただし項目数は媒体により差があり、macOS版についてはセキュリティ研究者パトリック・ウォードル氏の分析で37項目とされています。アンソロピックはヘルプセンターで、目的はアカウントの大量作成や転売といった不正利用の検知であり、実施期間は12月15日から27日、対象はFree・Pro・Max・Ultraの1割未満で、TeamとEnterpriseは対象外と説明。また、端末にUmber Finchという名前のファイルが存在しても、検査が実行されたことやデータが収集されたことを意味しないとしています。12月27日にはClaude Codeチームのアディ・オスマニ氏がテストであったことと機能停止を認め、会社として収集データの削除を表明しました。謝罪の有無については、確認できた範囲の報道では見当たりませんでした。モジュールは12月28日公開のデスクトップ版20.3155.2および旧系列の19.39161.8から削除され、AndroidとiOSの類似コードも削除する方針とされています。批判が続いているのは、同意を求めていない点、利用者側で無効化する手段が見つからなかった点、実行可否をサーバー側が決めていた点です。本番組はアンソロピックのモデルを用いて制作していますが、手心を加えることも誇張することもなく、確認できた報道の範囲でお伝えしています。報道は新しく、細部は今後変わる可能性があります。後半は中国の身体性AI企業ロビーアントの資金調達です。アントグループが2024年12月に立ち上げた同社は、12月29日にシリーズAで60億元（換算レートにより差がありますがおよそ1300億円）を調達したと発表しました。20社を超える投資家が参加し、評価額は非公表。資金はロボット向け基盤モデルの開発と、工場の荷役や物流の仕分けといった実務への展開に充てるとしています。</description>

@@ -13,7 +13,7 @@
       <link>https://kenmae-arch.github.io/podcast_automation_ai</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:24:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:20:13 +0000</lastBuildDate>
     <itunes:author>AI Insights Daily Podcast</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://kenmae-arch.github.io/podcast_automation_ai/cover.jpg"/>
@@ -22,6 +22,13 @@
       <itunes:name>AI Insights Daily Podcast</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>2027年1月2日：アンソロピックCTOラフル・パティル氏が二つのプライバシー問題を謝罪——端末チェック『アンバーフィンチ』に加え、クロード利用者のチャットタイトル等を不正検知ベンダーSiftへ2年以上意図せず共有していたと新たに判明、通知の遅れを認めプライバシー原則の公表・ベンダー監査・データ削減・Siftデータ削除を表明／ニューヨーク州『レイズ法』が1月1日施行、売上5億ドル超・10の26乗FLOP超のフロンティアモデル大手に安全枠組み策定と72時間以内のインシデント報告を義務付け</title>
+      <description>1月2日土曜日は『AIの説明責任』をテーマに二本立て。(1)番組が使うAI企業アンソロピックのCTOラフル・パティル氏が二つのプライバシー問題を謝罪。既報の端末チェック機能アンバーフィンチに加え、クロード利用者のチャットタイトル等を不正検知ベンダーSiftへ2年以上意図せず共有していたことが新たに判明。通知の遅れを認め、プライバシー原則公表・ベンダー監査・不要なデータ収集の削減・Siftデータの削除を表明。(2)ニューヨーク州のレイズ法が1月1日施行。売上5億ドル超かつ10の26乗FLOP超で学習したフロンティアモデルの大手開発者に、安全枠組みの策定・公表、透明性レポート、重大インシデントの72時間以内・差し迫った危険の24時間以内の報告を義務付け。カリフォルニアに続く州規制の動き。</description>
+      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2027-01-02.mp3</guid>
+      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2027-01-02.mp3" length="3070046" type="audio/mpeg"/>
+      <pubDate>Fri, 01 Jan 2027 15:20:13 +0000</pubDate>
+    </item>
     <item>
       <title>2027年1月1日：中国ムーアスレッズが国産AI用GPU『S6000』を発表(12/29)——前世代比で計算力約3倍と自社説明、256基接続のスーパーノードや10万基規模クラスター構想も、米国では1/1発効の新法でNVIDIAブラックウェルの対中販売禁止へ／Sand AIが動画生成『MAGI-2』(約4820億パラメータ)のオープンウェイト公開、音声と映像を同期し最長30秒／EntrustがPlainID買収でAIエージェントの権限制御を強化</title>
       <description>2027年最初のエピソードは、AIを支える半導体とモデル公開の話題を3本。(1)中国のMoore Threadsが12月29日、北京の開発者イベントで新GPU『S6000』を発表。前世代比で計算力約3倍と自社説明し、256基接続のスーパーノードや10万基規模のクラスター設計も公開。ただし性能は自社計測で第三者検証はこれから、売上も未計上。米国で1月1日に発効する新法でNVIDIAのBlackwellの対中販売が禁じられる見通しが背景。(2)中国のSand AIが12月28日、動画生成モデルMAGI-2(約4820億パラメータ)のオープンウェイトを公開。音声と映像を同期し最長30秒、ただし動作に高性能GPU8枚が必要で商用は別ライセンス。(3)デジタル認証大手のEntrustがイスラエルのPlainIDを買収し、AIエージェントの権限制御を強化。買収額は非公表(現地報道で約2.5億ドル)。</description>

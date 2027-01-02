@@ -13,7 +13,7 @@
       <link>https://kenmae-arch.github.io/podcast_automation_ai</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:17:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:26:06 +0000</lastBuildDate>
     <itunes:author>AI Insights Daily Podcast</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://kenmae-arch.github.io/podcast_automation_ai/cover.jpg"/>
@@ -22,6 +22,13 @@
       <itunes:name>AI Insights Daily Podcast</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>2027年1月3日：SpaceXAI(旧xAI)が新主力『Grok 5』ベータを公開——約1.8兆パラメーターと前世代Grok 4.7(2.1兆)より少なく『ループ型トランスフォーマー』で効率化、第三者の性能指標は34→60へ大幅向上と報道(数値は外部報道ベース)／River AIが合計2.66兆パラメーターの公開モデル『River-1-Base』を公開、混合エキスパートで一度に動くのは約528億・4人60日で開発とRiverは説明／モルガン・スタンレーはAI半導体の資金調達が2027年に世界3500億ドル規模(前年比約2.3倍)と予測と報道</title>
+      <description>1月3日日曜日は年末年始に相次いだ大型モデル公開を中心に3本。(1)イーロン・マスク氏のSpaceXAI(旧xAI)が12月31日、主力モデルGrok 5のベータを公開。パラメーターは約1.8兆と前世代Grok 4.7の2.1兆より少なく、同じ層に繰り返し計算を通す『ループ型トランスフォーマー』で効率化と説明。第三者のAI性能指標は34→60へ向上と報道(数値は外部報道ベース)。(2)新興River AIが同日、合計2.66兆パラメーターの公開(オープンウェイト)モデルRiver-1-Baseを公開。混合エキスパートで一度に動くのは約528億、4人60日で開発とRiverは説明。指示調整前のベースモデル。(3)モルガン・スタンレーはAI半導体の資金調達が2027年に世界3500億ドル規模(前年比約2.3倍)と予測と報道。</description>
+      <guid isPermaLink="false">https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2027-01-03.mp3</guid>
+      <enclosure url="https://kenmae-arch.github.io/podcast_automation_ai/audio/episode_2027-01-03.mp3" length="3315388" type="audio/mpeg"/>
+      <pubDate>Sat, 02 Jan 2027 15:26:06 +0000</pubDate>
+    </item>
     <item>
       <title>2027年1月2日：アンソロピックCTOラフル・パティル氏が二つのプライバシー問題を謝罪——端末チェック『アンバーフィンチ』に加え、クロード利用者のチャットタイトル等を不正検知ベンダーSiftへ2年以上意図せず共有していたと新たに判明、通知の遅れを認めプライバシー原則の公表・ベンダー監査・データ削減・Siftデータ削除を表明／ニューヨーク州『レイズ法』が1月1日施行、売上5億ドル超・10の26乗FLOP超のフロンティアモデル大手に安全枠組み策定と72時間以内のインシデント報告を義務付け</title>
       <description>1月2日土曜日は『AIの説明責任』をテーマに二本立て。(1)番組が使うAI企業アンソロピックのCTOラフル・パティル氏が二つのプライバシー問題を謝罪。既報の端末チェック機能アンバーフィンチに加え、クロード利用者のチャットタイトル等を不正検知ベンダーSiftへ2年以上意図せず共有していたことが新たに判明。通知の遅れを認め、プライバシー原則公表・ベンダー監査・不要なデータ収集の削減・Siftデータの削除を表明。(2)ニューヨーク州のレイズ法が1月1日施行。売上5億ドル超かつ10の26乗FLOP超で学習したフロンティアモデルの大手開発者に、安全枠組みの策定・公表、透明性レポート、重大インシデントの72時間以内・差し迫った危険の24時間以内の報告を義務付け。カリフォルニアに続く州規制の動き。</description>
